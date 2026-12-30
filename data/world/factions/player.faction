@@ -1,6 +1,6 @@
 {
 	"portraits":{
-		"standard_male":[
+		"player_male":[
 			"graphics/Emma.png",
 			"graphics/Noah.png",
 			"graphics/NoahEmma.png",
@@ -32,7 +32,7 @@
 			"graphics/Ensemble/Distortion/Reverb.png",
 			"graphics/Ensemble/Distortion/Yesterdays_Promise.png",
 		],
-		"standard_female":[
+		"player_female":[
 			"graphics/Eileen.png",
 			"graphics/Tanya.png",
 			"graphics/Xiao.png",
